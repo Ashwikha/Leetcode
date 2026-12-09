@@ -88,6 +88,7 @@ Leetcode problems in C,C++,java,etc.
 | [0061-rotate-list](https://github.com/Ashwikha/Leetcode/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ashwikha/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Ashwikha/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ashwikha/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Ashwikha/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Ashwikha/Leetcode/tree/master/0234-palindrome-linked-list) |
@@ -101,6 +102,7 @@ Leetcode problems in C,C++,java,etc.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Ashwikha/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Ashwikha/Leetcode/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ashwikha/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ashwikha/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Ashwikha/Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Ashwikha/Leetcode/tree/master/0234-palindrome-linked-list) |
@@ -182,6 +184,7 @@ Leetcode problems in C,C++,java,etc.
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Ashwikha/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Ashwikha/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Ashwikha/Leetcode/tree/master/2733-neither-minimum-nor-maximum) |
@@ -292,4 +295,12 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/Ashwikha/Leetcode/tree/master/0212-word-search-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
