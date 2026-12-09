@@ -189,16 +189,19 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Matrix
 |  |
@@ -236,6 +239,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 ## Design
 |  |
 | ------- |
