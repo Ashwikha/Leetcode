@@ -18,6 +18,7 @@ Leetcode problems in C,C++,java,etc.
 | [0396-rotate-function](https://github.com/Ashwikha/Leetcode/tree/master/0396-rotate-function) |
 | [0643-maximum-average-subarray-i](https://github.com/Ashwikha/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/Ashwikha/Leetcode/tree/master/0682-baseball-game) |
+| [1004-max-consecutive-ones-iii](https://github.com/Ashwikha/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1089-duplicate-zeros](https://github.com/Ashwikha/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Ashwikha/Leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Ashwikha/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -45,6 +46,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Ashwikha/Leetcode/tree/master/0035-search-insert-position) |
+| [1004-max-consecutive-ones-iii](https://github.com/Ashwikha/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Bit Manipulation
 |  |
@@ -243,6 +245,7 @@ Leetcode problems in C,C++,java,etc.
 | [0219-contains-duplicate-ii](https://github.com/Ashwikha/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ashwikha/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Ashwikha/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/Ashwikha/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1652-defuse-the-bomb](https://github.com/Ashwikha/Leetcode/tree/master/1652-defuse-the-bomb) |
 ## Graph Theory
 |  |
@@ -280,6 +283,7 @@ Leetcode problems in C,C++,java,etc.
 ## Prefix Sum
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Ashwikha/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1732-find-the-highest-altitude](https://github.com/Ashwikha/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/Ashwikha/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [3903-smallest-stable-index-i](https://github.com/Ashwikha/Leetcode/tree/master/3903-smallest-stable-index-i) |
