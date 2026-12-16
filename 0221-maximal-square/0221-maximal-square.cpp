@@ -10,8 +10,8 @@ public:
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(matrix[i][j]=='1'){
-                    int top=dp[i+1][j];
-                    int left=dp[i][j+1];
+                    int left=dp[i+1][j];
+                    int top=dp[i][j+1];
                     int topleft=dp[i][j];
                     dp[i+1][j+1]=1+min(top,min(left,topleft));
                 }
