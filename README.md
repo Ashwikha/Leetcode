@@ -11,6 +11,7 @@ Leetcode problems in C,C++,java,etc.
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashwikha/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ashwikha/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ashwikha/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/Ashwikha/Leetcode/tree/master/0137-single-number-ii) |
 | [0189-rotate-array](https://github.com/Ashwikha/Leetcode/tree/master/0189-rotate-array) |
 | [0212-word-search-ii](https://github.com/Ashwikha/Leetcode/tree/master/0212-word-search-ii) |
@@ -200,6 +201,7 @@ Leetcode problems in C,C++,java,etc.
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ashwikha/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
@@ -208,6 +210,7 @@ Leetcode problems in C,C++,java,etc.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
@@ -215,6 +218,7 @@ Leetcode problems in C,C++,java,etc.
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ashwikha/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
@@ -224,6 +228,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ashwikha/Leetcode/tree/master/0054-spiral-matrix) |
+| [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0212-word-search-ii](https://github.com/Ashwikha/Leetcode/tree/master/0212-word-search-ii) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2965-find-missing-and-repeated-values](https://github.com/Ashwikha/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
