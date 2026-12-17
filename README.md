@@ -8,6 +8,7 @@ Leetcode problems in C,C++,java,etc.
 | ------- |
 | [0035-search-insert-position](https://github.com/Ashwikha/Leetcode/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/Ashwikha/Leetcode/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/Ashwikha/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashwikha/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ashwikha/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ashwikha/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -165,6 +166,7 @@ Leetcode problems in C,C++,java,etc.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Ashwikha/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ashwikha/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ashwikha/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0221-maximal-square](https://github.com/Ashwikha/Leetcode/tree/master/0221-maximal-square) |
@@ -230,6 +232,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ashwikha/Leetcode/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/Ashwikha/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0212-word-search-ii](https://github.com/Ashwikha/Leetcode/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/Ashwikha/Leetcode/tree/master/0221-maximal-square) |
