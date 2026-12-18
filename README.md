@@ -167,6 +167,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Ashwikha/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0072-edit-distance](https://github.com/Ashwikha/Leetcode/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ashwikha/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ashwikha/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0221-maximal-square](https://github.com/Ashwikha/Leetcode/tree/master/0221-maximal-square) |
@@ -241,6 +242,7 @@ Leetcode problems in C,C++,java,etc.
 ## String
 |  |
 | ------- |
+| [0072-edit-distance](https://github.com/Ashwikha/Leetcode/tree/master/0072-edit-distance) |
 | [0212-word-search-ii](https://github.com/Ashwikha/Leetcode/tree/master/0212-word-search-ii) |
 | [0306-additive-number](https://github.com/Ashwikha/Leetcode/tree/master/0306-additive-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ashwikha/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
