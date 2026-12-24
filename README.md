@@ -190,6 +190,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Ashwikha/Leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Ashwikha/Leetcode/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Ashwikha/Leetcode/tree/master/0396-rotate-function) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Ashwikha/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2965-find-missing-and-repeated-values](https://github.com/Ashwikha/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -351,4 +352,8 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ashwikha/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ashwikha/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
