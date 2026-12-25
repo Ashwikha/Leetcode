@@ -58,6 +58,7 @@ Leetcode problems in C,C++,java,etc.
 | ------- |
 | [0137-single-number-ii](https://github.com/Ashwikha/Leetcode/tree/master/0137-single-number-ii) |
 | [0338-counting-bits](https://github.com/Ashwikha/Leetcode/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Ashwikha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Ashwikha/Leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Ashwikha/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/Ashwikha/Leetcode/tree/master/3370-smallest-number-with-all-set-bits) |
@@ -192,6 +193,7 @@ Leetcode problems in C,C++,java,etc.
 | [0189-rotate-array](https://github.com/Ashwikha/Leetcode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Ashwikha/Leetcode/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Ashwikha/Leetcode/tree/master/0396-rotate-function) |
+| [0672-bulb-switcher-ii](https://github.com/Ashwikha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Ashwikha/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2965-find-missing-and-repeated-values](https://github.com/Ashwikha/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ashwikha/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -215,6 +217,7 @@ Leetcode problems in C,C++,java,etc.
 | ------- |
 | [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Ashwikha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ashwikha/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
@@ -224,6 +227,7 @@ Leetcode problems in C,C++,java,etc.
 | ------- |
 | [0130-surrounded-regions](https://github.com/Ashwikha/Leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Ashwikha/Leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Ashwikha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Ashwikha/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ashwikha/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
