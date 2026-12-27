@@ -171,6 +171,7 @@ Leetcode problems in C,C++,java,etc.
 | [3174-clear-digits](https://github.com/Ashwikha/Leetcode/tree/master/3174-clear-digits) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashwikha/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Ashwikha/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Ashwikha/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -205,6 +206,7 @@ Leetcode problems in C,C++,java,etc.
 | [3536-maximum-product-of-two-digits](https://github.com/Ashwikha/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ashwikha/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ashwikha/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Ashwikha/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -278,6 +280,7 @@ Leetcode problems in C,C++,java,etc.
 | [3174-clear-digits](https://github.com/Ashwikha/Leetcode/tree/master/3174-clear-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashwikha/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashwikha/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/Ashwikha/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
