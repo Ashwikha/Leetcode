@@ -48,6 +48,7 @@ Leetcode problems in C,C++,java,etc.
 | [3842-toggle-light-bulbs](https://github.com/Ashwikha/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ashwikha/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Ashwikha/Leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ashwikha/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -334,6 +335,7 @@ Leetcode problems in C,C++,java,etc.
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Ashwikha/Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2574-left-and-right-sum-differences](https://github.com/Ashwikha/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [3903-smallest-stable-index-i](https://github.com/Ashwikha/Leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ashwikha/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Monotonic Stack
 |  |
 | ------- |
