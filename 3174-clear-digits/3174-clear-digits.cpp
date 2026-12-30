@@ -1,20 +1,22 @@
 class Solution {
 public:
     string clearDigits(string s) {
-        string t;
+        stack<char>st;
         for(int i=0;i<s.size();i++){
-            if(s[i]>='0' && s[i]<='9'){
-                if(!t.empty()){
-                    t.pop_back();
-                    
-                }
+            if(s[i]>='a' && s[i]<='z'){
+                st.push(s[i]);
             }
             else
             {
-                t.push_back(s[i]);
+                st.pop();
             }
-            
         }
+        string t;
+        while(!st.empty()){
+            t+=st.top();
+            st.pop();
+        }
+        reverse(t.begin(),t.end());
         return t;
     }
 };
