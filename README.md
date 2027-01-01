@@ -102,6 +102,7 @@ Leetcode problems in C,C++,java,etc.
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Ashwikha/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Ashwikha/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Ashwikha/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/Ashwikha/Leetcode/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ashwikha/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Ashwikha/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
@@ -325,6 +326,7 @@ Leetcode problems in C,C++,java,etc.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Ashwikha/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [2974-minimum-number-game](https://github.com/Ashwikha/Leetcode/tree/master/2974-minimum-number-game) |
 ## Enumeration
 |  |
@@ -373,10 +375,12 @@ Leetcode problems in C,C++,java,etc.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Ashwikha/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Ashwikha/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/Ashwikha/Leetcode/tree/master/0148-sort-list) |
 ## Bipartite Graph
 |  |
@@ -390,4 +394,8 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Ashwikha/Leetcode/tree/master/0278-first-bad-version) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Ashwikha/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
