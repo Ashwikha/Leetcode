@@ -56,6 +56,7 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Ashwikha/Leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Ashwikha/Leetcode/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ashwikha/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Ashwikha/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Bit Manipulation
@@ -382,4 +383,8 @@ Leetcode problems in C,C++,java,etc.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ashwikha/Leetcode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ashwikha/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
