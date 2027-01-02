@@ -159,6 +159,7 @@ Leetcode problems in C,C++,java,etc.
 | [0219-contains-duplicate-ii](https://github.com/Ashwikha/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ashwikha/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Ashwikha/Leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ashwikha/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Ashwikha/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ashwikha/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Ashwikha/Leetcode/tree/master/2206-divide-array-into-equal-pairs) |
@@ -281,6 +282,7 @@ Leetcode problems in C,C++,java,etc.
 | [1221-split-a-string-in-balanced-strings](https://github.com/Ashwikha/Leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1446-consecutive-characters](https://github.com/Ashwikha/Leetcode/tree/master/1446-consecutive-characters) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Ashwikha/Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ashwikha/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/Ashwikha/Leetcode/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ashwikha/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Ashwikha/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
